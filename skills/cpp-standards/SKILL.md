@@ -16,6 +16,10 @@ project that already ships its own `.clang-format` wins over this file.
   `if`/`for`/`while`/`switch`/function; `else`/`catch` follow the closing
   brace on the same line.
 - 80-column limit; wrap long expressions with a 4-space continuation.
+- No space before a colon: `class Derived: public Base`,
+  `enum class MsgType: uint8_t`, `Derived(): value(0)`,
+  `for (int value: values)`, `int value: 3`. Labels (`public:`,
+  `case 1:`) follow the same rule.
 - Bind `*` and `&` to the type: `Client* client`, `const std::string& name`.
 - One statement per line. A single-statement body may omit braces;
   anything longer must use braces.
@@ -33,6 +37,12 @@ ColumnLimit: 80
 PointerAlignment: Left
 DerivePointerAlignment: false
 SpacesBeforeTrailingComments: 2
+SpaceBeforeCtorInitializerColon: false
+SpaceBeforeEnumUnderlyingTypeColon: false
+SpaceBeforeInheritanceColon: false
+SpaceBeforeRangeBasedForLoopColon: false
+SpaceBeforeCaseColon: false
+BitFieldColonSpacing: After
 ```
 
 Run `clang-format -i` on changed files. If `clang-format` is not installed,
