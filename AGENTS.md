@@ -37,6 +37,10 @@ The User prefer use fish, sometimes you need to sync settings from ~/.config/fis
 Use fd instead of find for better perfomance
 Use rg(ripgrep) instead of grep for better performance
 
+## Skills
+
+Agent skills live in `skills/<name>/SKILL.md` in this repo, symlinked into `~/.claude/skills/`. Load them when the task matches their description (e.g. `cpp-standards` for any C++ work).
+
 ## Other Repos
 
 Read each project's own AGENTS.md first when working in it.
