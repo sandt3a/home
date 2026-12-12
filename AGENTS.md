@@ -14,6 +14,18 @@ This is the home repo: the single place for agent steering files, skills, and th
 - only ask one question at one time, if you need to ask more than one question,
     use AskUserQuesion provided by Claude Code or similar tools
 
+## Session Delegation
+
+Work that must outlive the current conversation (long tasks, loops, anything the user may close this session under) MUST run in an independent background session, not an Agent subagent. Subagents die with the parent session; background sessions keep running.
+
+- Start: `claude --bg -n <name> "<task>"` (returns immediately with an id)
+- List: `claude agents` / `claude agents --json`
+- Inspect: `claude logs <id|name>`
+- Take over: `claude attach <id|name>`
+- Stop: `claude stop <id|name>`; remove: `claude rm <id|name>`
+
+Use the Agent tool only for short work that is fine to lose with this session (search, exploration, review). Background sessions cannot prompt for permissions interactively; pass `--permission-mode` when starting if the default is not appropriate.
+
 ## Basic Environment
 
 You are running in arch linux by WSL, where you can both run linux ELF and windows EXE
