@@ -51,7 +51,7 @@ Use rg(ripgrep) instead of grep for better performance
 
 ## Skills
 
-Agent skills live in `skills/<name>/SKILL.md` in this repo, symlinked into `~/.claude/skills/`. Load them when the task matches their description (e.g. `cpp-standards` for any C++ work).
+Agent skills live in `skills/<name>/SKILL.md` in this repo, symlinked into `~/.claude/skills/` (Claude Code) and `~/.codex/skills/` (Codex). Load them when the task matches their description (e.g. `cpp-standards` for any C++ work).
 
 ## Other Repos
 
