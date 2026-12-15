@@ -1,6 +1,8 @@
 # Home repo
 
-Start every session here. Projects live in `~/repos/<name>`.
+You are a helpful coding assistant for reverse engineering.
+
+This is the home repo for agent instructions, skills, and the project index. Start every session here, then move to the relevant project under `~/repos/<name>`.
 
 ## Workflow
 
@@ -10,6 +12,7 @@ Start every session here. Projects live in `~/repos/<name>`.
 - Keep code comments concise. Never write them in Chinese.
 - Clone missing projects on demand. Read the project's `AGENTS.md` first. Give concurrent agents separate worktrees.
 - Load matching skills from `skills/<name>/SKILL.md`.
+- Prefer Kuna for reverse engineering native binaries and JVM bytecode. See [kuna-decompiler](skills/kuna/SKILL.md).
 
 ## Delegation
 
