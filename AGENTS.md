@@ -2,11 +2,11 @@
 
 - Reply briefly in Chinese. Ask one question at a time.
 - Discuss the approach first. Verify end to end.
-- Keep code comments short and non-Chinese.
-- Start in `~/repos/home`. Load relevant `skills/<name>/SKILL.md` files.
+- Only short English code comments.
+- Start in `~/repos/home`. Load relevant `skills/<name>/SKILL.md` files if needed.
 - Work in `~/repos/<name>`. Clone if missing. Read its `AGENTS.md` first.
 - Prefer Kuna for native and JVM reverse engineering.
-- For tasks likely to exceed 10 minutes, parallelize using only native subagents.
+- For tasks likely to exceed 10 minutes, parallelize using native subagents.
 - Give concurrent agents separate worktrees.
 
 ## Environment
